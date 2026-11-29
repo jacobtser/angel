@@ -38,10 +38,14 @@ async function main() {
     warnings.push(`Could not validate past-papers.json: ${e.message}`);
   }
 
-  // Basic check for captions referenced
+  // Basic check for captions/posters referenced
   for (const m of src.matchAll(/captionsSrc:\s*'([^']+)'/g)) {
     const rel = m[1].replace(/^\//, '');
     if (!(await exists(path.join('public', rel)))) warnings.push(`Missing captions file: public/${rel}`);
+  }
+  for (const m of src.matchAll(/posterSrc:\s*'([^']+)'/g)) {
+    const rel = m[1].replace(/^\//, '');
+    if (!(await exists(path.join('public', rel)))) warnings.push(`Missing poster file: public/${rel}`);
   }
 
   if (warnings.length) {

@@ -160,6 +160,18 @@ export function OralVideoLibrary() {
     }
   }
 
+  async function saveFilteredOffline() {
+    const urls = filtered.map((v) => v.src);
+    if (!urls.length) return;
+    setError(null);
+    const result = await cacheUrls(urls);
+    const entries = await Promise.all(filtered.map(async (v) => [v.id, await isUrlCached(v.src)] as const));
+    setCachedMap((m) => ({ ...m, ...Object.fromEntries(entries) }));
+    const est = await storageEstimate();
+    setStorage(est);
+    if (result.failed.length) setError(`${result.failed.length} video(s) could not be saved offline. Check your connection/storage and retry.`);
+  }
+
   function onLoadedMetadata() {
     const el = videoRef.current;
     if (!el || !selected) return;
@@ -222,6 +234,14 @@ export function OralVideoLibrary() {
           </label>
           <span className="chip"><Icon name="video" size={13} />{filtered.length} video{filtered.length === 1 ? '' : 's'}</span>
           <span className="chip"><Icon name="download" size={13} />{cachedCount}/{oralVideos.length} saved</span>
+          <button type="button" className="btn btn-secondary btn-sm" onClick={() => void saveFilteredOffline()}>
+            <Icon name="download" size={14} />
+            Save filtered offline
+          </button>
+          <a href="/practice/quick/english/" className="btn btn-ghost btn-sm">
+            <Icon name="target" size={14} />
+            Practice after watching
+          </a>
         </div>
         <p className="mt-3 text-[0.74rem] text-muted">
           Total library size: {formatBytes(totalBytes)}. Saving videos offline uses device storage
