@@ -20,6 +20,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [5, 6],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/kt9K2luWbm4.vtt',
+      posterSrc: '/videos/english/orals/posters/kt9K2luWbm4.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-_IODAH2c5OQ',
@@ -34,6 +37,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/_IODAH2c5OQ.vtt',
+      posterSrc: '/videos/english/orals/posters/_IODAH2c5OQ.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-7n0saw-2LsQ',
@@ -48,6 +54,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/7n0saw-2LsQ.vtt',
+      posterSrc: '/videos/english/orals/posters/7n0saw-2LsQ.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-alXVP6yqnO0',
@@ -62,6 +71,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/alXVP6yqnO0.vtt',
+      posterSrc: '/videos/english/orals/posters/alXVP6yqnO0.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-KWuLshomp-o',
@@ -76,6 +88,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/KWuLshomp-o.vtt',
+      posterSrc: '/videos/english/orals/posters/KWuLshomp-o.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-8X7wRwqpM20',
@@ -90,6 +105,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [5, 6],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/8X7wRwqpM20.vtt',
+      posterSrc: '/videos/english/orals/posters/8X7wRwqpM20.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-aFJUMZo0Fw8',
@@ -104,6 +122,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/aFJUMZo0Fw8.vtt',
+      posterSrc: '/videos/english/orals/posters/aFJUMZo0Fw8.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-9aqFAjEzgek',
@@ -118,6 +139,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/9aqFAjEzgek.vtt',
+      posterSrc: '/videos/english/orals/posters/9aqFAjEzgek.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-t_CVDSESnnw',
@@ -132,6 +156,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/t_CVDSESnnw.vtt',
+      posterSrc: '/videos/english/orals/posters/t_CVDSESnnw.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-h93GQk0TW5A',
@@ -146,6 +173,9 @@ export const oralVideos: OralVideo[] = [
     year: '2026',
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/h93GQk0TW5A.vtt',
+      posterSrc: '/videos/english/orals/posters/h93GQk0TW5A.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-Q4uJ4-AUoHg',
@@ -160,6 +190,9 @@ export const oralVideos: OralVideo[] = [
     year: '2025',
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/Q4uJ4-AUoHg.vtt',
+      posterSrc: '/videos/english/orals/posters/Q4uJ4-AUoHg.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-4W64lhDgmZE',
@@ -173,6 +206,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 39754115,
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/4W64lhDgmZE.vtt',
+      posterSrc: '/videos/english/orals/posters/4W64lhDgmZE.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-_KRFrbUHKrg',
@@ -186,6 +222,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 7311676,
     tests: [4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/_KRFrbUHKrg.vtt',
+      posterSrc: '/videos/english/orals/posters/_KRFrbUHKrg.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-1rU-pNCEf8I',
@@ -199,6 +238,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 32145612,
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/1rU-pNCEf8I.vtt',
+      posterSrc: '/videos/english/orals/posters/1rU-pNCEf8I.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-JV9yoo_Kd-k',
@@ -212,6 +254,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 5958610,
     tests: [5],
     skills: ['rhymes', 'vowels'],
+      captionsSrc: '/videos/english/orals/captions/JV9yoo_Kd-k.vtt',
+      posterSrc: '/videos/english/orals/posters/JV9yoo_Kd-k.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-moCBpvgi2P0',
@@ -225,6 +270,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 9073680,
     tests: [6],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/moCBpvgi2P0.vtt',
+      posterSrc: '/videos/english/orals/posters/moCBpvgi2P0.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-KQ0vbsB9hnw',
@@ -238,6 +286,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 8431296,
     tests: [7],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/KQ0vbsB9hnw.vtt',
+      posterSrc: '/videos/english/orals/posters/KQ0vbsB9hnw.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-yRPMrvTfOV0',
@@ -252,6 +303,9 @@ export const oralVideos: OralVideo[] = [
     year: '2013',
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/yRPMrvTfOV0.vtt',
+      posterSrc: '/videos/english/orals/posters/yRPMrvTfOV0.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-qQrYiY7JG14',
@@ -265,6 +319,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 36675820,
     tests: [1, 2, 3, 4, 5, 6, 7],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/qQrYiY7JG14.vtt',
+      posterSrc: '/videos/english/orals/posters/qQrYiY7JG14.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-8UfgD2HYSDg',
@@ -278,6 +335,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 59977668,
     tests: [1, 2, 3, 4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/8UfgD2HYSDg.vtt',
+      posterSrc: '/videos/english/orals/posters/8UfgD2HYSDg.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-k-PzjAcOU-8',
@@ -291,6 +351,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 60076038,
     tests: [5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/k-PzjAcOU-8.vtt',
+      posterSrc: '/videos/english/orals/posters/k-PzjAcOU-8.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-t7nRLtOxL2Y',
@@ -304,6 +367,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 12763093,
     tests: [1, 2, 3],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/t7nRLtOxL2Y.vtt',
+      posterSrc: '/videos/english/orals/posters/t7nRLtOxL2Y.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-YSBTxPBPlgg',
@@ -318,6 +384,9 @@ export const oralVideos: OralVideo[] = [
     year: '2024',
     tests: [4],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/YSBTxPBPlgg.vtt',
+      posterSrc: '/videos/english/orals/posters/YSBTxPBPlgg.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-0fdivvUXRVk',
@@ -331,6 +400,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 10626835,
     tests: [6],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/0fdivvUXRVk.vtt',
+      posterSrc: '/videos/english/orals/posters/0fdivvUXRVk.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-9XsgtFsvIC0',
@@ -344,6 +416,9 @@ export const oralVideos: OralVideo[] = [
     bytes: 17375399,
     tests: [8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/9XsgtFsvIC0.vtt',
+      posterSrc: '/videos/english/orals/posters/9XsgtFsvIC0.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
   {
     id: 'oralvid-Pnc3OUGufRk',
@@ -357,5 +432,8 @@ export const oralVideos: OralVideo[] = [
     bytes: 60998072,
     tests: [1, 2, 3, 4, 5, 6, 7, 8],
     skills: ['general'],
+      captionsSrc: '/videos/english/orals/captions/Pnc3OUGufRk.vtt',
+      posterSrc: '/videos/english/orals/posters/Pnc3OUGufRk.jpg',
+      licenseNote: 'YouTube source — for personal study use; verify permission before redistribution.',
     },
 ];
