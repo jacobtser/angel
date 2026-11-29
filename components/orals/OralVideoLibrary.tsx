@@ -21,6 +21,25 @@ function formatBytes(bytes?: number): string {
   return `${mb >= 100 ? mb.toFixed(0) : mb.toFixed(1)} MB`;
 }
 
+type Cue = { start: number; end: number; text: string };
+function parseVtt(vtt: string): Cue[] {
+  const blocks = vtt.replace(/\r/g, '').split(/\n\n+/);
+  const cues: Cue[] = [];
+  for (const block of blocks) {
+    const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+    const timeLine = lines.find((l) => l.includes('-->'));
+    if (!timeLine) continue;
+    const m = timeLine.match(/(\d+:)?(\d{2}):(\d{2})\.(\d{3})\s+-->\s+(\d+:)?(\d{2}):(\d{2})\.(\d{3})/);
+    if (!m) continue;
+    const toSec = (hh: string | undefined, mm: string, ss: string, ms: string) => (Number(hh?.replace(':','') ?? 0) * 3600) + (Number(mm) * 60) + Number(ss) + (Number(ms) / 1000);
+    const start = toSec(m[1], m[2], m[3], m[4]);
+    const end = toSec(m[5], m[6], m[7], m[8]);
+    const text = lines.filter((l) => l !== timeLine && !/^\d+$/.test(l) && l !== 'WEBVTT').join(' ');
+    if (text) cues.push({ start, end, text });
+  }
+  return cues;
+}
+
 const skillLabels: Record<OralVideoSkill | 'all', string> = {
   all: 'All skills',
   vowels: 'Vowels',
@@ -91,6 +110,8 @@ export function OralVideoLibrary() {
   const [saving, setSaving] = useState<Record<string, boolean>>({});
   const [error, setError] = useState<string | null>(null);
   const [storage, setStorage] = useState<{ usage: number; quota: number } | null>(null);
+  const [cues, setCues] = useState<Cue[]>([]);
+  const [statusMsg, setStatusMsg] = useState('');
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   const years = useMemo(() => {
@@ -135,12 +156,36 @@ export function OralVideoLibrary() {
 
   useEffect(() => {
     setError(null);
-  }, [selected?.id]);
+    setCues([]);
+    const src = selected?.captionsSrc;
+    if (!src) return;
+    let alive = true;
+    void fetch(src).then((r) => r.ok ? r.text() : '').then((t) => { if (alive && t) setCues(parseVtt(t)); }).catch(() => {});
+    return () => { alive = false; };
+  }, [selected?.id, selected?.captionsSrc]);
 
   const selectedProgress = selected ? state.videoProgress[selected.id] : undefined;
   const progressPct = selectedProgress?.durationSeconds
     ? (selectedProgress.watchedSeconds / selectedProgress.durationSeconds) * 100
     : 0;
+  const related = useMemo(() => {
+    if (!selected) return [];
+    const selTests = new Set(selected.tests ?? []);
+    const selSkills = new Set(selected.skills ?? []);
+    return oralVideos
+      .filter((v) => v.id !== selected.id)
+      .map((v) => {
+        let score = 0;
+        for (const t of v.tests ?? []) if (selTests.has(t)) score += 2;
+        for (const s of v.skills ?? []) if (selSkills.has(s)) score += 1;
+        if (v.year && v.year === selected.year) score += 1;
+        return { v, score };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 4)
+      .map((x) => x.v);
+  }, [selected]);
 
   async function toggleCache(video: OralVideo) {
     setSaving((s) => ({ ...s, [video.id]: true }));
@@ -148,10 +193,12 @@ export function OralVideoLibrary() {
       if (cachedMap[video.id]) {
         await removeCachedUrl(video.src);
         setCachedMap((m) => ({ ...m, [video.id]: false }));
+        setStatusMsg('Offline copy removed.');
       } else {
         const result = await cacheUrls([video.src]);
         setCachedMap((m) => ({ ...m, [video.id]: result.failed.length === 0 }));
         if (result.failed.length) setError('Could not save this video for offline use. Check your connection and try again.');
+        else setStatusMsg('Video saved for offline use.');
       }
       const est = await storageEstimate();
       setStorage(est);
@@ -170,6 +217,7 @@ export function OralVideoLibrary() {
     const est = await storageEstimate();
     setStorage(est);
     if (result.failed.length) setError(`${result.failed.length} video(s) could not be saved offline. Check your connection/storage and retry.`);
+    else setStatusMsg(`${urls.length} video(s) saved for offline use.`);
   }
 
   function onLoadedMetadata() {
@@ -301,15 +349,45 @@ export function OralVideoLibrary() {
                     Progress: {Math.round(progressPct)}% watched{selectedProgress?.completed ? ' • completed' : ''}.
                   </p>
                 )}
+                <div className="sr-only" aria-live="polite">{statusMsg}</div>
                 {error && (
                   <div className="mt-3 rounded-xl bg-[var(--gold-soft)] p-3 text-[0.78rem] leading-relaxed text-[var(--gold-ink)]" role="status">
                     <div className="flex items-start gap-2"><Icon name="alert" size={14} /><span>{error}</span></div>
                   </div>
                 )}
-                {!selected.captionsSrc && (
+                {selected.captionsSrc ? (
+                  <details className="mt-3 rounded-xl border border-line bg-elev p-3">
+                    <summary className="cursor-pointer text-[0.78rem] font-semibold text-ink">Transcript / captions</summary>
+                    <p className="mt-2 text-[0.72rem] text-muted">Placeholder captions are included; replace VTT files with accurate transcripts for best results.</p>
+                    <div className="mt-2 max-h-44 space-y-1 overflow-auto">
+                      {cues.length ? cues.map((c, i) => (
+                        <button
+                          key={i}
+                          type="button"
+                          className="block w-full rounded-lg px-2 py-1 text-left text-[0.74rem] text-soft hover:bg-[var(--bg-sunk)]"
+                          onClick={() => { if (videoRef.current) { videoRef.current.currentTime = c.start; videoRef.current.play().catch(() => {}); } }}
+                        >
+                          <span className="mr-2 tabular text-muted">{formatDuration(Math.floor(c.start))}</span>{c.text}
+                        </button>
+                      )) : <p className="text-[0.74rem] text-muted">No transcript cues loaded.</p>}
+                    </div>
+                  </details>
+                ) : (
                   <p className="mt-3 text-[0.72rem] text-muted">
                     Captions/transcript: not yet added for this video. You can still use the YouTube source for captions when available.
                   </p>
+                )}
+                {related.length > 0 && (
+                  <div className="mt-4 border-t border-line pt-3">
+                    <p className="text-[0.78rem] font-semibold text-ink">Related videos</p>
+                    <div className="mt-2 flex flex-wrap gap-2">
+                      {related.map((v) => (
+                        <button key={v.id} type="button" className="chip hover:border-rose" onClick={() => setSelectedId(v.id)}>
+                          {v.title}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
                 )}
               </div>
             </div>
