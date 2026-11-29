@@ -210,6 +210,11 @@ export function OralVideoLibrary() {
   async function saveFilteredOffline() {
     const urls = filtered.map((v) => v.src);
     if (!urls.length) return;
+    const total = filtered.reduce((n, v) => n + (v.bytes ?? 0), 0);
+    if (total > 200 * 1024 * 1024) {
+      const ok = window.confirm(`Save ${filtered.length} videos (${formatBytes(total)}) for offline use? This may use significant storage and data.`);
+      if (!ok) return;
+    }
     setError(null);
     const result = await cacheUrls(urls);
     const entries = await Promise.all(filtered.map(async (v) => [v.id, await isUrlCached(v.src)] as const));
@@ -344,6 +349,9 @@ export function OralVideoLibrary() {
                     Source on YouTube
                   </a>
                 </div>
+                <p className="mt-2 text-[0.72rem] text-muted">
+                  {selected.licenseNote ?? 'Source attribution kept for study use. Verify rights/permissions before public redistribution.'}
+                </p>
                 {progressPct > 0 && (
                   <p className="mt-3 text-[0.74rem] text-muted">
                     Progress: {Math.round(progressPct)}% watched{selectedProgress?.completed ? ' • completed' : ''}.

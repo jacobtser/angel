@@ -171,6 +171,8 @@ export interface OralVideo {
   sha256?: string;
   /** Source URL for attribution. */
   sourceUrl?: string;
+  /** License/usage note for attribution and governance. */
+  licenseNote?: string;
 }
 
 export interface OralVideoProgress {

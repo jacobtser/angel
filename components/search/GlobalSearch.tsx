@@ -70,6 +70,7 @@ export function GlobalSearch({
             onChange={(e) => { setQ(e.target.value); setOpen(true); }}
             onFocus={() => setOpen(true)}
             onBlur={() => setTimeout(() => setOpen(false), 120)}
+            onKeyDown={(e) => { if (e.key === 'Escape') { setOpen(false); (e.target as HTMLInputElement).blur(); } }}
             placeholder="Search topics, papers, videos... (Ctrl+K)"
             className="w-full bg-transparent text-ink outline-none placeholder:text-muted"
             autoFocus={autoFocus}
