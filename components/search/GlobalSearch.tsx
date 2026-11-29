@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { Icon } from '@/components/ui/Icon';
@@ -21,12 +21,33 @@ export function GlobalSearch({
   const searchParams = useSearchParams();
   const initialQ = pathname === '/search' ? (searchParams.get('q') ?? '') : '';
   const [q, setQ] = useState(initialQ);
+  const inputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (pathname === '/search') setQ(searchParams.get('q') ?? '');
   }, [pathname, searchParams]);
 
-  const results = useMemo(() => (q.trim().length > 1 ? searchContent(q, 6) : []), [q]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        inputRef.current?.focus();
+        setOpen(true);
+      }
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (e.target as HTMLElement | null)?.tagName?.toLowerCase();
+        if (tag !== 'input' && tag !== 'textarea' && !(e.target as HTMLElement | null)?.isContentEditable) {
+          e.preventDefault();
+          inputRef.current?.focus();
+          setOpen(true);
+        }
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  const results = useMemo(() => (q.trim().length > 1 ? searchContent(q, { limit: 6 }) : []), [q]);
   const [open, setOpen] = useState(false);
 
   function submit(e: React.FormEvent) {
@@ -44,11 +65,12 @@ export function GlobalSearch({
           <Icon name="search" size={15} />
           <span className="sr-only">Search</span>
           <input
+            ref={inputRef}
             value={q}
             onChange={(e) => { setQ(e.target.value); setOpen(true); }}
             onFocus={() => setOpen(true)}
             onBlur={() => setTimeout(() => setOpen(false), 120)}
-            placeholder="Search topics, papers, videos..."
+            placeholder="Search topics, papers, videos... (Ctrl+K)"
             className="w-full bg-transparent text-ink outline-none placeholder:text-muted"
             autoFocus={autoFocus}
           />

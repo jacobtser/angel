@@ -1,25 +1,27 @@
 'use client';
 
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { Icon } from '@/components/ui/Icon';
 import { GlobalSearch } from './GlobalSearch';
-import { searchContent } from '@/lib/search';
+import { searchContent, type SearchKind } from '@/lib/search';
 
-const kindLabel: Record<string, string> = {
-  subject: 'Subject',
-  topic: 'Topic',
+const kindLabel: Record<SearchKind | 'all', string> = {
+  all: 'All',
+  subject: 'Subjects',
+  topic: 'Topics',
   literature: 'Literature',
-  paper: 'Past paper',
-  'oral-video': 'Oral video',
-  page: 'Page',
+  paper: 'Past papers',
+  'oral-video': 'Oral videos',
+  page: 'Pages',
 };
 
 export function SearchResults() {
   const params = useSearchParams();
   const q = (params.get('q') ?? '').trim();
-  const results = useMemo(() => searchContent(q, 50), [q]);
+  const [kind, setKind] = useState<SearchKind | 'all'>('all');
+  const results = useMemo(() => searchContent(q, { limit: 50, kinds: kind === 'all' ? undefined : [kind] }), [q, kind]);
 
   return (
     <div>
@@ -43,6 +45,18 @@ export function SearchResults() {
             {q ? `Results for “${q}”` : 'Start typing to search'}
           </h2>
           {q && <span className="chip">{results.length} result{results.length === 1 ? '' : 's'}</span>}
+        </div>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {(Object.keys(kindLabel) as Array<SearchKind | 'all'>).map((k) => (
+            <button
+              key={k}
+              type="button"
+              onClick={() => setKind(k)}
+              className={`chip ${kind === k ? 'chip-leaf' : ''}`}
+            >
+              {kindLabel[k]}
+            </button>
+          ))}
         </div>
 
         {!q ? (
