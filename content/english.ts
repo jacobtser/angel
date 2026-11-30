@@ -16,9 +16,9 @@ export const english: SubjectMeta = {
   accent: 'rose',
   tagline: 'The paper that opens every other door.',
   description:
-    'Lexis, structure, comprehension, summary and essay craft — taught in the order the paper tests them, with the reading load broken into small pieces.',
+    'Lexis, structure, comprehension, summary, essay craft and literature — taught in the order the paper tests them, with the reading load broken into small pieces.',
   examShape: [
-    'Paper 1 — 80 objective questions in 1 hour (lexis and structure)',
+    'Paper 1 — 80 objective questions in 1 hour (lexis, structure and literature)',
     'Paper 2 — one essay from five, plus comprehension and summary, in 2 hours',
     'Paper 3 — oral English / listening, 45 minutes (check your entry)',
   ],
@@ -27,7 +27,7 @@ export const english: SubjectMeta = {
   paperUrl: '/papers/english/wassce-2023.pdf',
   paperLabel: 'WASSCE 2023 English Language Paper 1',
   paperSource: 'English Language/WASSCE/wassce 2023 english.pdf',
-  hasLiterature: false,
+  hasLiterature: true,
   hasOrals: true,
   topics: [
     /* ------------------------------------------------------------------ */

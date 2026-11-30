@@ -11,6 +11,7 @@ const kindLabel: Record<SearchKind | 'all', string> = {
   all: 'All',
   subject: 'Subjects',
   topic: 'Topics',
+  literature: 'Literature',
   paper: 'Past papers',
   'oral-video': 'Oral videos',
   page: 'Pages',
@@ -30,7 +31,7 @@ export function SearchResults() {
           <p className="eyebrow">Search</p>
           <h1 className="display-lg mt-2">Find what you need</h1>
           <p className="prose-angel mt-3 max-w-2xl">
-            Search subjects, topics, past papers, oral exam videos, and study pages.
+            Search subjects, topics, literature, past papers, oral exam videos, and study pages.
           </p>
           <div className="mt-4 max-w-xl">
             <GlobalSearch autoFocus />
@@ -59,7 +60,7 @@ export function SearchResults() {
         </div>
 
         {!q ? (
-          <p className="mt-3 text-[0.88rem] text-muted">Try “orals”, “comprehension”, “2023 paper”, “algebra”, or “stress”.</p>
+          <p className="mt-3 text-[0.88rem] text-muted">Try “orals”, “comprehension”, “poetry”, “2023 paper”, or “stress”.</p>
         ) : results.length === 0 ? (
           <div className="mt-4 rounded-2xl border border-line bg-elev p-5 text-sm text-muted">
             No results found. Try a different keyword, subject name, year, or test number.

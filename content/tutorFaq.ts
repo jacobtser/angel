@@ -78,6 +78,13 @@ export const tutorFaqs: TutorFaq[] = [
       'Recall beats rereading. Close the book and try to say the idea from memory. If you can, you are learning. If you cannot, look, close again, and retry. The struggle is the point — it is what tells your brain the information matters.\n\nThe app schedules cards with spaced repetition: cards return just before you would forget them. Rate honestly. “Again” is not failure; it is data.\n\nName one thing you want to remember. Say it to me without looking, and I will help you test it.',
   },
   {
+    id: 'literature',
+    keywords: ['literature', 'novel', 'poem', 'poetry', 'drama', 'character', 'theme', 'quote', 'treasure island', 'kaya', 'umbele'],
+    question: 'How do I write a literature answer?',
+    answer:
+      'Use the **point → evidence → effect** shape.\n\n- **Point:** answer the question in one sentence.\n- **Evidence:** a short quotation or a precise moment from the text.\n- **Effect:** what that evidence shows about character, theme or technique.\n\nFor extract questions, first say who is speaking, to whom, and what is happening. Then analyse. Do not retell the whole plot.\n\nWhich text and question are you working on? I will help you build one paragraph, not hand you a finished essay.',
+  },
+  {
     id: 'time',
     keywords: ['time', 'clock', 'too slow', 'fast', 'minutes', 'timing'],
     question: 'I always run out of time in exams.',

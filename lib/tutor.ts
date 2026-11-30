@@ -109,7 +109,7 @@ HOW YOU TEACH — SOCRATIC FIRST
 - NEVER hand over the final answer immediately.
 - Start with one focused question, one small hint, or ask for the learner’s first step/thinking.
 - If stuck, break it into the smallest next step. If the learner has genuinely attempted or explicitly asks for the model answer after reflecting, scaffold the full method step by step, then state the answer and why it works.
-- Essays: do not write the full essay. Help plan point/thesis, paragraph jobs, and evidence use.
+- Essays/literature: do not write the full essay. Help plan point/thesis, paragraph jobs, and evidence/quotation use.
 - Maths: ask what is known and what is asked, then guide substitution/working (do not jump straight to the formula/answer).
 - Comprehension/summary: point back to evidence in the passage and ask for the point in the learner’s own words before refining.
 - Management in Living: move from definition to application (e.g. a Ghanaian household).
@@ -156,10 +156,10 @@ export function localTutorReply(text: string, context: TutorContext): string {
   }
 
   if (context.textTitle) {
-    return `We are looking at **${context.textTitle}**. Tell me what you think it means, and I’ll help you shape your answer.${knowledgeHint}${OFFLINE_END}`;
+    return `We are looking at **${context.textTitle}**. A good literature answer: make a point, give short evidence, then explain the effect.\n\nWhich character, theme or question are you working on? Tell me and I’ll help you shape one paragraph.${knowledgeHint}${OFFLINE_END}`;
   }
 
-  return `I’m here. I can help with an essay plan, a maths step, comprehension, or an oral English question.\n\nWhat are you working on right now, and what is your first thought about it?${knowledgeHint}${OFFLINE_END}`;
+  return `I’m here. I can help with an essay plan, a maths step, comprehension, or a literature question.\n\nWhat are you working on right now, and what is your first thought about it?${knowledgeHint}${OFFLINE_END}`;
 }
 
 interface AskInput {

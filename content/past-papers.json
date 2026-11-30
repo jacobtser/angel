@@ -1383,7 +1383,7 @@
     "year": "2023",
     "label": "WASSCE 2023 — English Language 1 (Objective), Part A",
     "source": "English Language/WASSCE — 2023 paper",
-    "note": "Questions 1–50: Lexis and Structure (Sections I–V).",
+    "note": "Questions 1–50: Lexis and Structure (Sections I–V). The Literature section for this paper is in the next two blocks, both alternatives included.",
     "pdf": "/papers/english/wassce-2023.pdf",
     "items": [
       {
@@ -1695,7 +1695,7 @@
     "year": "2020",
     "label": "WASSCE 2020 — English Language 1 (Objective), Part A",
     "source": "English Language/WASSCE — 2020 paper",
-    "note": "Questions 1–50: Lexis and Structure (Sections I–V).",
+    "note": "Questions 1–50: Lexis and Structure (Sections I–V). The Literature section for this paper is in the next two blocks, both alternatives included.",
     "pdf": "/papers/english/wassce-2020.pdf",
     "items": [
       {
@@ -1999,6 +1999,766 @@
         "q": "We therefore had to re-roof that ____ of the house.",
         "a": "A — side",
         "why": "A house is re-roofed on a side; \"phase\" and \"line\" do not describe a part of a building."
+      }
+    ]
+  },
+  {
+    "id": "english-2020-6",
+    "subject": "english",
+    "year": "2020",
+    "label": "WASSCE 2020 — Part B (Literature)",
+    "source": "English Language/WASSCE — 2020 paper",
+    "note": "Questions 51–80: Prose (Great Expectations / No Sweetness Here), Drama (Merchant of Venice / Ananse in the Land of Idiots), Poetry (non-African and African). Items marked \"check\" depend on the page of your edition.",
+    "pdf": "/papers/english/wassce-2020.pdf",
+    "items": [
+      {
+        "n": "51",
+        "q": "Prose, Great Expectations: \"My father, Pip, he were given to drink…\" Who spoke these words?",
+        "a": "A — Joe",
+        "why": "Joe Gargery speaks this way throughout — the ungrammatical, affectionate voice is his signature."
+      },
+      {
+        "n": "52",
+        "q": "Prose, Great Expectations: What was being discussed?",
+        "a": "C — Going to school",
+        "why": "Joe is recounting his own upbringing in the context of Pip being sent to school."
+      },
+      {
+        "n": "53",
+        "q": "Prose, Great Expectations: \"…he hammered away at my mother\" is an example of",
+        "a": "C — metaphor",
+        "why": "Hammering is applied to beating a person, transferring the action of a hammer without using \"like\" or \"as\"."
+      },
+      {
+        "n": "54",
+        "q": "Prose, Great Expectations: What does the extract say about the persona? He was",
+        "a": "D — violent and a drunkard",
+        "why": "The extract says he was \"given to drink\" and that when drunk he beat the mother."
+      },
+      {
+        "n": "55",
+        "q": "Prose, Great Expectations: Biddy was",
+        "a": "C — Pip's girlfriend",
+        "why": "Among these options this is the only one that fits Biddy's role in the novel; strictly she is Pip's childhood companion who later marries Joe.",
+        "flag": true
+      },
+      {
+        "n": "56",
+        "q": "Prose, Great Expectations: The speaker was about to travel to",
+        "a": "B — London",
+        "why": "Pip is leaving for London to be educated as a gentleman."
+      },
+      {
+        "n": "57",
+        "q": "Prose, Great Expectations: Two other characters present were",
+        "a": "D — Joe and Biddy",
+        "why": "This is the leave-taking at the forge, where Joe and Biddy see him off."
+      },
+      {
+        "n": "58",
+        "q": "Prose, Great Expectations: The speaker was thinking about the",
+        "a": "B — bright prospects at his new destination",
+        "why": "He says morning \"brightened\" his \"general prospect of life\" — his thoughts are on what awaits him."
+      },
+      {
+        "n": "59",
+        "q": "Prose, Great Expectations: The speaker was",
+        "a": "B — Pip",
+        "why": "The narrative is Pip's first-person retrospective."
+      },
+      {
+        "n": "60",
+        "q": "Prose, Great Expectations: What is the meaning of \"six days intervened between me and the day of departure\"?",
+        "a": "B — I have six more days to go",
+        "why": "\"Intervened between me and\" means standing between him and the event — six days still remain."
+      },
+      {
+        "n": "51",
+        "q": "Prose, No Sweetness Here: Setu abhors the big men because they",
+        "a": "A — sleep around with underage girls",
+        "why": "Setu's complaint is precisely that girls who have \"seen their blood not many moons gone\" sleep with men old enough to be their fathers."
+      },
+      {
+        "n": "52",
+        "q": "Prose, No Sweetness Here: Setu and Zirigu are",
+        "a": "C — husband and wife",
+        "why": "Their exchange is the familiar argument of a married couple in the story."
+      },
+      {
+        "n": "53",
+        "q": "Prose, No Sweetness Here: \"big men\" as used in the extract symbolizes",
+        "a": "D — affluence and corruption",
+        "why": "The men are \"big\" because of money, and the passage ties that money to sexual exploitation."
+      },
+      {
+        "n": "54",
+        "q": "Prose, No Sweetness Here: \"Maybe it is better that all mothers are not like you…\" — the speaker is",
+        "a": "D — Zirigu",
+        "why": "Zirigu is the character arguing with the mother-figure in this exchange.",
+        "flag": true
+      },
+      {
+        "n": "55",
+        "q": "Prose, No Sweetness Here: The figure of speech in \"the land would be flowing with the blood of all the big men\" is",
+        "a": "C — metaphor",
+        "why": "Blood is described as flowing like a river over the land — a comparison made without \"like\" or \"as\"."
+      },
+      {
+        "n": "56",
+        "q": "Prose, No Sweetness Here: What had occasioned this speech?",
+        "a": "B — Immorality of the big men",
+        "why": "The whole exchange is provoked by the conduct of wealthy men towards young girls."
+      },
+      {
+        "n": "57",
+        "q": "Prose, No Sweetness Here: The mother referred to in the extract is",
+        "a": "C — Maami Ama",
+        "why": "Maami Ama is the mother figure in the collection who confronts this behaviour."
+      },
+      {
+        "n": "58",
+        "q": "Prose, No Sweetness Here: \"Please little sister, I am not trying to interfere in your private life…\" — little sister refers to",
+        "a": "A — Mercy",
+        "why": "The exchange belongs to \"Two Sisters\", in which Mercy is the younger sister being advised.",
+        "flag": true
+      },
+      {
+        "n": "59",
+        "q": "Prose, No Sweetness Here: The speaker of that extract is",
+        "a": "B — Connie",
+        "why": "Connie is the elder sister who counsels Mercy in \"Two Sisters\".",
+        "flag": true
+      },
+      {
+        "n": "60",
+        "q": "Prose, No Sweetness Here: \"That man\" in the extract is",
+        "a": "B — Mensah Arthur",
+        "why": "He is the already-attached man at the centre of the sisters' disagreement.",
+        "flag": true
+      },
+      {
+        "n": "61",
+        "q": "Drama, Merchant of Venice: \"Mislike me not for my complexion…\" — the speaker is",
+        "a": "C — Morocco",
+        "why": "The Prince of Morocco opens his suit to Portia with exactly these lines."
+      },
+      {
+        "n": "62",
+        "q": "Drama, Merchant of Venice: \"The shadowed livery of the burnished sun\" suggests the speaker",
+        "a": "A — is at the mercy of the sun",
+        "why": "He calls his dark skin the \"livery\" (uniform) the sun has imposed on him — the sun has marked him.",
+        "flag": true
+      },
+      {
+        "n": "63",
+        "q": "Drama, Merchant of Venice: The addressee is",
+        "a": "D — Portia",
+        "why": "Morocco is addressing the heiress he has come to woo."
+      },
+      {
+        "n": "64",
+        "q": "Drama, Merchant of Venice: Which character was present at the scene?",
+        "a": "B — Nerissa",
+        "why": "Nerissa attends Portia throughout the casket scenes."
+      },
+      {
+        "n": "65",
+        "q": "Drama, Merchant of Venice: One of the themes of the play is",
+        "a": "A — justice and mercy",
+        "why": "The trial of Antonio turns entirely on the opposition between strict justice and mercy."
+      },
+      {
+        "n": "66",
+        "q": "Drama, Merchant of Venice: \"In Belmont is a lady richly left…\" — these words were spoken",
+        "a": "D — in a street in Venice",
+        "why": "Bassanio speaks them to Antonio in Venice, describing Portia who lives in Belmont."
+      },
+      {
+        "n": "67",
+        "q": "Drama, Merchant of Venice: To whom were these words spoken?",
+        "a": "B — Antonio",
+        "why": "Bassanio is explaining to Antonio why he needs money to travel to Belmont."
+      },
+      {
+        "n": "68",
+        "q": "Drama, Merchant of Venice: What is the meaning of \"In Belmont is a lady richly left\"?",
+        "a": "A — A lady with substantial fortune lives in Belmont",
+        "why": "\"Richly left\" means left wealthy — that is, she has inherited a large fortune."
+      },
+      {
+        "n": "69",
+        "q": "Drama, Merchant of Venice: The speaker intended to ____ the lady in question.",
+        "a": "B — marry (the option is missing in the scan)",
+        "why": "Bassanio's purpose is to woo and marry Portia; the OCR lost this option entirely.",
+        "flag": true
+      },
+      {
+        "n": "70",
+        "q": "Drama, Merchant of Venice: The lady in question is",
+        "a": "B — Portia",
+        "why": "Portia is the rich heiress of Belmont."
+      },
+      {
+        "n": "61",
+        "q": "Drama, Ananse in the Land of Idiots: \"How can such a sleepy scarecrow embody the watchful vigilance of an empire?\" — who is referred to?",
+        "a": "C — Akpala",
+        "why": "Akpala is the drowsy guard being mocked in this line."
+      },
+      {
+        "n": "62",
+        "q": "Drama, Ananse in the Land of Idiots: The figure of speech in \"sleepy scarecrow\" is",
+        "a": "A — metaphor",
+        "why": "A man is called a scarecrow directly, with no \"like\" or \"as\"."
+      },
+      {
+        "n": "63",
+        "q": "Drama, Ananse in the Land of Idiots: The speaker is",
+        "a": "B — Mbasila",
+        "why": "Mbasila is the character voicing this contempt."
+      },
+      {
+        "n": "64",
+        "q": "Drama, Ananse in the Land of Idiots: The speaker was being",
+        "a": "B — sarcastic",
+        "why": "The rhetorical question is mockery, not a genuine enquiry."
+      },
+      {
+        "n": "65",
+        "q": "Drama, Ananse in the Land of Idiots: The sleepy scarecrow was supposed to be a",
+        "a": "D — guard",
+        "why": "\"Watchful vigilance\" is the duty of a guard, which the man is failing to perform."
+      },
+      {
+        "n": "66",
+        "q": "Drama, Ananse in the Land of Idiots: \"What sort of request is that? What purpose would that serve…\" — the speaker and addressee are",
+        "a": "B — King and Akpala",
+        "why": "The King is rejecting a request put to him by Akpala."
+      },
+      {
+        "n": "67",
+        "q": "Drama, Ananse in the Land of Idiots: The request was that",
+        "a": "B — the princess and her peers sing and dance",
+        "why": "That is the entertainment being asked for in this scene."
+      },
+      {
+        "n": "68",
+        "q": "Drama, Ananse in the Land of Idiots: One other character present at the scene is",
+        "a": "B — Mbasila",
+        "why": "Mbasila is on stage for this exchange."
+      },
+      {
+        "n": "69",
+        "q": "Drama, Ananse in the Land of Idiots: \"You are a condemned man striving to buy back your life\" is",
+        "a": "B — metaphorical",
+        "why": "Life is treated as a commodity that can be bought back — a transfer of meaning."
+      },
+      {
+        "n": "70",
+        "q": "Drama, Ananse in the Land of Idiots: Which word best describes the addressee?",
+        "a": "A — Deceitful",
+        "why": "The addressee is Ananse, the trickster whose defining trait is deceit."
+      },
+      {
+        "n": "71",
+        "q": "Poetry, The Definition of Love: \"Magnanimous despair\" illustrates",
+        "a": "C — antithesis",
+        "why": "Two opposing ideas — greatness and hopelessness — are yoked together for contrast."
+      },
+      {
+        "n": "72",
+        "q": "Poetry, The Definition of Love: \"As lines so love oblique may well themselves in every angle greet\" contrasts with the poet's feeling of",
+        "a": "B — separation",
+        "why": "The lines may meet at every angle; the lovers, by contrast, never can."
+      },
+      {
+        "n": "73",
+        "q": "Poetry, Ozymandias: The theme is best expressed as",
+        "a": "A — time triumphs over all things",
+        "why": "The shattered statue and the empty desert show that power does not survive time."
+      },
+      {
+        "n": "74",
+        "q": "Poetry, Ozymandias: The end of the poem is",
+        "a": "C — ironic",
+        "why": "The boast \"Look on my works, ye Mighty, and despair!\" is answered by bare sand."
+      },
+      {
+        "n": "75",
+        "q": "Poetry, The Road Not Taken: The setting is",
+        "a": "A — morning",
+        "why": "The poem is set in a \"yellow wood\" at the start of a day's walking; morning is the time given in the options."
+      },
+      {
+        "n": "76",
+        "q": "Poetry, The Road Not Taken: In the last stanza, the poet's mood is",
+        "a": "A — solemn",
+        "why": "He will tell the story \"with a sigh\", which colours the ending with reflection rather than triumph.",
+        "flag": true
+      },
+      {
+        "n": "77",
+        "q": "Poetry, What Tomas Said in a Pub: The poem is dominated by images associated with",
+        "a": "B — taste",
+        "why": "The poem is built around drinking in a pub, so the imagery is gustatory."
+      },
+      {
+        "n": "78",
+        "q": "Poetry, What Tomas Said in a Pub: Part of the poem's message is conveyed by",
+        "a": "A — repetition",
+        "why": "The refrain-like repetition carries the poem's argument about contentment."
+      },
+      {
+        "n": "79",
+        "q": "Poetry, Mirror: The speaker is",
+        "a": "D — the mirror",
+        "why": "The opening line \"I am not cruel, only truthful\" is the mirror speaking about itself."
+      },
+      {
+        "n": "80",
+        "q": "Poetry, Mirror: The poem is about",
+        "a": "A — the fear of ageing",
+        "why": "The woman looks into the mirror and then the lake, and sees time passing her."
+      },
+      {
+        "n": "71",
+        "q": "Poetry, Lest We Should Be The Last: The setting is",
+        "a": "B — dusk",
+        "why": "The poem's imagery of fading light places it at dusk."
+      },
+      {
+        "n": "72",
+        "q": "Poetry, Lest We Should Be The Last: \"We begin in hope and end in ____\"",
+        "a": "D — disappointment",
+        "why": "The line sets hope against its collapse."
+      },
+      {
+        "n": "73",
+        "q": "Poetry, Lost Friends: The lost friends in the poem are the",
+        "a": "A — dead",
+        "why": "The poem mourns companions who have died."
+      },
+      {
+        "n": "74",
+        "q": "Poetry, Lost Friends: \"Their new addiction\" refers to",
+        "a": "D — work",
+        "why": "The survivors have turned to work as a way of coping with grief."
+      },
+      {
+        "n": "75",
+        "q": "Poetry, Makola: The poem is best described as",
+        "a": "C — descriptive",
+        "why": "It presents the market through accumulated sensory detail rather than plot or song."
+      },
+      {
+        "n": "76",
+        "q": "Poetry, Makola: \"Why must it all be in his terms, at his convenience?\" illustrates",
+        "a": "B — rhetorical question",
+        "why": "The question is asked for effect, not to obtain an answer."
+      },
+      {
+        "n": "77",
+        "q": "Poetry, Silver Wedding: The theme is the reward of",
+        "a": "C — ageing",
+        "why": "A silver wedding marks twenty-five years, so the poem reflects on what endurance over time brings.",
+        "flag": true
+      },
+      {
+        "n": "78",
+        "q": "Poetry, Silver Wedding: The images associated with the celebration appeal mostly to our sense of",
+        "a": "C — sight",
+        "why": "The poem's celebration is built from visual images of the occasion."
+      },
+      {
+        "n": "79",
+        "q": "Poetry, They Hunt The Night: \"they sought to put us away\" — \"they\" refers to the",
+        "a": "A — oppressors",
+        "why": "The poem is about a persecuted people and those who hunt them."
+      },
+      {
+        "n": "80",
+        "q": "Poetry, They Hunt The Night: The poem ends on a tone of",
+        "a": "B — defiance",
+        "why": "The closing stance is resistance, not submission or reconciliation."
+      }
+    ]
+  },
+  {
+    "id": "english-2023-7",
+    "subject": "english",
+    "year": "2023",
+    "label": "WASSCE 2023 — Part B (Literature)",
+    "source": "English Language/WASSCE — 2023 paper",
+    "note": "Questions 51–80: Prose (Treasure Island / The Kaya Girl), Drama (An Enemy of the People / The Son of Umbele), Poetry (non-African and African). Items marked \"check\" depend on the page of your edition.",
+    "pdf": "/papers/english/wassce-2023.pdf",
+    "items": [
+      {
+        "n": "51",
+        "q": "Prose, Treasure Island: \"How that personage haunted my dreams…\" — \"that personage\" refers to",
+        "a": "A — the nut-brown man",
+        "why": "The description matches the old sea-faring guest, Billy Bones, whose appearance Jim describes in just these terms.",
+        "flag": true
+      },
+      {
+        "n": "52",
+        "q": "Prose, Treasure Island: \"…the surf roared along the cove\" is an example of",
+        "a": "D — personification",
+        "why": "The surf is given the human or animal action of roaring."
+      },
+      {
+        "n": "53",
+        "q": "Prose, Treasure Island: The general atmosphere in the extract is that of",
+        "a": "C — fear",
+        "why": "The dream-haunting and \"diabolical expressions\" create dread."
+      },
+      {
+        "n": "54",
+        "q": "Prose, Treasure Island: Patrons of the Admiral Benbow sang with the man because they",
+        "a": "D — were afraid of him",
+        "why": "They join in out of intimidation, not enjoyment."
+      },
+      {
+        "n": "55",
+        "q": "Prose, Treasure Island: \"I don't like treasure voyages on any account…\" — the speaker is",
+        "a": "A — Captain Smollett",
+        "why": "Smollett is the cautious captain who distrusts the whole enterprise."
+      },
+      {
+        "n": "56",
+        "q": "Prose, Treasure Island: The speaker's mood is that of",
+        "a": "A — anger",
+        "why": "He is voicing sharp disapproval of the secrecy surrounding the voyage."
+      },
+      {
+        "n": "57",
+        "q": "Prose, Treasure Island: The figure of speech in \"the secret has been told to the parrot\" is",
+        "a": "C — symbolism",
+        "why": "The parrot stands for how completely the secret has leaked."
+      },
+      {
+        "n": "58",
+        "q": "Prose, Treasure Island: The parrot is",
+        "a": "B — John Silver",
+        "why": "The parrot, Captain Flint, belongs to Long John Silver — the question asks whose it is.",
+        "flag": true
+      },
+      {
+        "n": "59",
+        "q": "Prose, Treasure Island: The story is about buccaneers and the",
+        "a": "D — hidden treasure",
+        "why": "The plot turns on the location of Flint's buried hoard.",
+        "flag": true
+      },
+      {
+        "n": "60",
+        "q": "Prose, Treasure Island: The character associated with heroism is",
+        "a": "C — Jim Hawkins",
+        "why": "Jim is the novel's young hero, whose courage drives much of the action."
+      },
+      {
+        "n": "51",
+        "q": "Prose, The Kaya Girl: \"They held an award ceremony for me…\" — \"They\" refers to",
+        "a": "B — the district education officers",
+        "why": "The ceremony is an official one organised by the education authority.",
+        "flag": true
+      },
+      {
+        "n": "52",
+        "q": "Prose, The Kaya Girl: The award ceremony was for",
+        "a": "D — exceptional performance in BECE",
+        "why": "The award celebrates her results in the Basic Education Certificate Examination."
+      },
+      {
+        "n": "53",
+        "q": "Prose, The Kaya Girl: The speaker got for her award a",
+        "a": "C — scholarship",
+        "why": "The prize is support for further schooling."
+      },
+      {
+        "n": "54",
+        "q": "Prose, The Kaya Girl: The listener described the speaker as",
+        "a": "B — brilliant",
+        "why": "The praise is for academic ability."
+      },
+      {
+        "n": "55",
+        "q": "Prose, The Kaya Girl: The listener felt",
+        "a": "A — proud",
+        "why": "The listener's reaction is pride in the speaker's achievement."
+      },
+      {
+        "n": "56",
+        "q": "Prose, The Kaya Girl: \"Sorry Madam! I said with an ingratiating smile…\" — the speaker is",
+        "a": "A — Abena",
+        "why": "Abena is the shop assistant whose voice this is."
+      },
+      {
+        "n": "57",
+        "q": "Prose, The Kaya Girl: The extract shows that the speaker is",
+        "a": "D — flattering",
+        "why": "\"Ingratiating\" means trying to please in order to gain favour."
+      },
+      {
+        "n": "58",
+        "q": "Prose, The Kaya Girl: The customer's reaction was that of",
+        "a": "A — anger",
+        "why": "The customer \"marched into the shop\", and the speaker is apprehensive about a complaint."
+      },
+      {
+        "n": "59",
+        "q": "Prose, The Kaya Girl: In the meanwhile, Faiza had",
+        "a": "A — disappeared",
+        "why": "The backward nod shows Faiza slipping away while the speaker deals with the customer.",
+        "flag": true
+      },
+      {
+        "n": "60",
+        "q": "Prose, The Kaya Girl: \"She looked the type\" — she is described as always",
+        "a": "C — complaining",
+        "why": "The speaker fears a complaint, which tells us the customer's reputation."
+      },
+      {
+        "n": "61",
+        "q": "Drama, An Enemy of the People: \"I know — but he won't do that, my dear Peter…\" — the speaker is",
+        "a": "B — Katherine Stockmann",
+        "why": "Katherine addresses her brother Peter; the \"my dear Peter\" marks the relationship."
+      },
+      {
+        "n": "62",
+        "q": "Drama, An Enemy of the People: The Badger is",
+        "a": "B — Morten Kiil",
+        "why": "Morten Kiil is nicknamed the Badger in the play."
+      },
+      {
+        "n": "63",
+        "q": "Drama, An Enemy of the People: \"that\" refers to",
+        "a": "B — changing his will",
+        "why": "The exchange concerns Morten Kiil threatening to alter his will."
+      },
+      {
+        "n": "64",
+        "q": "Drama, An Enemy of the People: Peter is the speaker's",
+        "a": "C — brother",
+        "why": "Peter Stockmann is Katherine's brother and the doctor's brother."
+      },
+      {
+        "n": "65",
+        "q": "Drama, An Enemy of the People: The protagonist is",
+        "a": "A — Dr. Thomas Stockmann",
+        "why": "The play follows his stand over the contaminated baths."
+      },
+      {
+        "n": "66",
+        "q": "Drama, An Enemy of the People: The antagonist is",
+        "a": "D — Peter Stockmann",
+        "why": "The Mayor opposes his brother at every turn."
+      },
+      {
+        "n": "67",
+        "q": "Drama, An Enemy of the People: \"Well, tell your grandfather, then…\" — the speaker is",
+        "a": "B — Morten Kiil",
+        "why": "Kiil is the one who reveals he has bought the tannery."
+      },
+      {
+        "n": "68",
+        "q": "Drama, An Enemy of the People: The addressee's grandfather is",
+        "a": "B — Morten Kiil",
+        "why": "The addressee is Petra, and Kiil is her grandfather."
+      },
+      {
+        "n": "69",
+        "q": "Drama, An Enemy of the People: \"not right in the upper storey\" is a",
+        "a": "A — metaphor",
+        "why": "The mind is spoken of as an upper floor of a building."
+      },
+      {
+        "n": "70",
+        "q": "Drama, An Enemy of the People: What the speaker blames the tannery for is the",
+        "a": "D — pollution of the Municipal Baths",
+        "why": "The tannery's effluent is what contaminates the baths and starts the whole conflict."
+      },
+      {
+        "n": "61",
+        "q": "Drama, The Son of Umbele: The character who shot himself is",
+        "a": "C — Benko",
+        "why": "Benko takes his own life at the play's crisis.",
+        "flag": true
+      },
+      {
+        "n": "62",
+        "q": "Drama, The Son of Umbele: The character who appreciates Joshua's love is",
+        "a": "B — Duella",
+        "why": "Duella is the one who recognises and returns Joshua's affection."
+      },
+      {
+        "n": "63",
+        "q": "Drama, The Son of Umbele: The setting is a",
+        "a": "B — fishing village",
+        "why": "The community lives by fishing, which is why the nets and the sea recur."
+      },
+      {
+        "n": "64",
+        "q": "Drama, The Son of Umbele: \"…my mother provided for me. I had everything I wanted, even my special world…\" — the speaker is",
+        "a": "C — Joshua",
+        "why": "Joshua is the privileged son being described.",
+        "flag": true
+      },
+      {
+        "n": "65",
+        "q": "Drama, The Son of Umbele: The addressee is",
+        "a": "C — Attu",
+        "why": "Attu is the character receiving this account.",
+        "flag": true
+      },
+      {
+        "n": "66",
+        "q": "Drama, The Son of Umbele: The speaker comes from a ____ family.",
+        "a": "D — rich",
+        "why": "\"I had everything I wanted\" is the point of the speech."
+      },
+      {
+        "n": "67",
+        "q": "Drama, The Son of Umbele: \"even my special world\" is a",
+        "a": "C — symbol",
+        "why": "The \"special world\" stands for his protected, privileged upbringing."
+      },
+      {
+        "n": "68",
+        "q": "Drama, The Son of Umbele: \"For all you know, they might be lying at the bottom of the sea.\" — \"they\" refers to",
+        "a": "C — the fishing nets",
+        "why": "The nets are what would be lost at the bottom of the sea."
+      },
+      {
+        "n": "69",
+        "q": "Drama, The Son of Umbele: \"…they never learn. They will make food for the trouts…\" — the speaker is",
+        "a": "C — Benko",
+        "why": "Benko is the voice of this bitter remark."
+      },
+      {
+        "n": "70",
+        "q": "Drama, The Son of Umbele: The speaker is being",
+        "a": "D — humorous",
+        "why": "The image of the drowned becoming food for fish is grimly comic."
+      },
+      {
+        "n": "71",
+        "q": "Poetry, Anthem for Doomed Youth: The poem is about",
+        "a": "D — war",
+        "why": "It is a protest against the slaughter of young soldiers."
+      },
+      {
+        "n": "72",
+        "q": "Poetry, Anthem for Doomed Youth: \"Only the stuttering rifles' rapid rattle\" illustrates",
+        "a": "A — alliteration",
+        "why": "The repeated r and t sounds imitate the gunfire."
+      },
+      {
+        "n": "73",
+        "q": "Poetry, I Sit and Look Out: The dominant theme is",
+        "a": "B — life's disappointments",
+        "why": "The speaker catalogues the sorrows and injustices of the world."
+      },
+      {
+        "n": "74",
+        "q": "Poetry, I Sit and Look Out: The speaker is",
+        "a": "C — detached",
+        "why": "He sits and observes without intervening — that distance is the poem's point."
+      },
+      {
+        "n": "75",
+        "q": "Poetry, Batter my Heart: The poem is about",
+        "a": "A — faith",
+        "why": "It is a prayer for God to break and remake the speaker's devotion."
+      },
+      {
+        "n": "76",
+        "q": "Poetry, Batter my Heart: \"Except you enthrall me, never shall be free, Nor ever chaste, except you ravish me\" illustrates",
+        "a": "B — paradox",
+        "why": "Captivity is said to bring freedom and violation to bring purity — apparent contradictions that hold a truth."
+      },
+      {
+        "n": "77",
+        "q": "Poetry, Piano: The poem is about",
+        "a": "A — recollecting the past",
+        "why": "A song triggers the speaker's memory of his mother and childhood."
+      },
+      {
+        "n": "78",
+        "q": "Poetry, Piano: The setting is",
+        "a": "D — winter",
+        "why": "The memory places \"winter outside\" and the cosy parlour within."
+      },
+      {
+        "n": "79",
+        "q": "Poetry, If We Must Die: The poem is a",
+        "a": "D — sonnet",
+        "why": "It is a fourteen-line poem in sonnet form."
+      },
+      {
+        "n": "80",
+        "q": "Poetry, If We Must Die: The poem deals with the issue of",
+        "a": "C — oppression",
+        "why": "It calls on the oppressed to resist with dignity rather than die passively."
+      },
+      {
+        "n": "71",
+        "q": "Poetry, Nightfall in Soweto: The poem is about",
+        "a": "C — the negative effects of darkness",
+        "why": "Nightfall brings fear and violence to the township."
+      },
+      {
+        "n": "72",
+        "q": "Poetry, Nightfall in Soweto: The dominant figure of speech is",
+        "a": "A — personification",
+        "why": "Night is given human intentions and actions throughout."
+      },
+      {
+        "n": "73",
+        "q": "Poetry, The Weaver Bird: The weaver bird symbolizes",
+        "a": "B — colonialism",
+        "why": "The bird builds its nest in the speaker's tree and displaces him — the colonial intrusion."
+      },
+      {
+        "n": "74",
+        "q": "Poetry, The Weaver Bird: \"And laid its eggs on our only tree\" suggests",
+        "a": "C — invasion",
+        "why": "The bird claims the one tree that belongs to the speaker."
+      },
+      {
+        "n": "75",
+        "q": "Poetry, Night Rain: The poem deals with the issue of",
+        "a": "D — poverty",
+        "why": "The rain exposes the poet's poverty and the contrast with the wealthy."
+      },
+      {
+        "n": "76",
+        "q": "Poetry, Night Rain: The setting is the",
+        "a": "B — countryside",
+        "why": "The poem's huts, thatch and rain place it in a rural setting."
+      },
+      {
+        "n": "77",
+        "q": "Poetry, An African Thunderstorm: The poem is about the power of",
+        "a": "A — nature",
+        "why": "The storm overwhelms the human world it passes through."
+      },
+      {
+        "n": "78",
+        "q": "Poetry, An African Thunderstorm: The atmosphere is one of",
+        "a": "D — confusion",
+        "why": "The storm scatters people and animals into disorder."
+      },
+      {
+        "n": "79",
+        "q": "Poetry, Once Upon a Time: The poem is about the breakdown of",
+        "a": "D — social values",
+        "why": "It laments the loss of sincerity and warmth in social conduct.",
+        "flag": true
+      },
+      {
+        "n": "80",
+        "q": "Poetry, Once Upon a Time: \"they used to shake hands with their hearts but that's gone, son\" — the speaker is",
+        "a": "C — sad",
+        "why": "The tone is regret for what has been lost."
       }
     ]
   },

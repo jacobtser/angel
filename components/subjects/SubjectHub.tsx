@@ -248,8 +248,20 @@ export function SubjectHub({ subjectId }: { subjectId: SubjectId }) {
             })}
           </div>
 
-          {subject.hasOrals && (
-            <div className="mt-5">
+          {subject.hasLiterature && (
+            <div className="mt-5 grid gap-3 sm:grid-cols-2">
+              <Link href="/literature/" className="surface group flex items-center gap-4 p-5">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--rose-soft)] text-rose">
+                  <Icon name="quote" size={20} />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-display text-lg font-semibold">Literature companion</span>
+                  <span className="mt-0.5 block text-[0.76rem] leading-relaxed text-muted">
+                    Four set texts and ten poems, with themes, characters and essay plans.
+                  </span>
+                </span>
+                <Icon name="arrow-right" size={16} className="shrink-0 text-muted group-hover:text-leaf" />
+              </Link>
               <Link href="/orals/" className="surface group flex items-center gap-4 p-5">
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--plum-soft)] text-plum">
                   <Icon name="headphones" size={20} />

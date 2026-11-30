@@ -63,6 +63,20 @@ export default function SubjectsPage() {
           as="h2"
         />
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <Link href="/literature/" className="surface group p-5 transition-transform hover:-translate-y-0.5">
+            <span className="grid h-11 w-11 place-items-center rounded-xl bg-[var(--rose-soft)] text-rose">
+              <Icon name="quote" size={20} />
+            </span>
+            <h3 className="mt-3 font-display text-xl font-semibold">Literature companion</h3>
+            <p className="mt-1 text-sm leading-relaxed text-muted">
+              Four set texts and ten poems with themes, characters, symbols and essay plans.
+            </p>
+            <span className="mt-3 inline-flex items-center gap-1 text-[0.78rem] font-semibold text-leaf">
+              Browse the texts
+              <Icon name="arrow-right" size={14} className="transition-transform group-hover:translate-x-1" />
+            </span>
+          </Link>
+
           <Link href="/papers/" className="surface group p-5 transition-transform hover:-translate-y-0.5">
             <span className="grid h-11 w-11 place-items-center rounded-xl bg-[var(--sky-soft)] text-sky">
               <Icon name="layers" size={20} />
