@@ -814,10 +814,6 @@ export default function SettingsPage() {
                 Past papers
               </Link>
               <span className="text-muted">·</span>
-              <Link href="/literature/" className="text-[0.74rem] font-semibold text-leaf hover:underline">
-                Literature library
-              </Link>
-              <span className="text-muted">·</span>
               <a
                 href="https://ghanawaec.org/"
                 target="_blank"

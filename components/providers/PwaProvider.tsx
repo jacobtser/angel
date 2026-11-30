@@ -94,6 +94,7 @@ export function PwaProvider({ children }: { children: React.ReactNode }) {
           .register('/sw.js', { scope: '/' })
           .then((reg) => {
             void refreshOfflineCount();
+            void reg.update().catch(() => {});
             const markWaiting = () => {
               if (reg.waiting) {
                 setWaitingWorker(reg.waiting);

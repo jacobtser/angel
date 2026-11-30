@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: '%s · Auntie Angel',
   },
   description:
-    'An offline-first WASSCE study companion for English Language, Core Mathematics and Management in Living. Lessons, past questions, literature, games and a Socratic tutor who helps you think.',
+    'An offline-first WASSCE study companion for English Language, Core Mathematics and Management in Living. Lessons, past questions, games and a Socratic tutor who helps you think.',
   applicationName: 'Auntie Angel',
   manifest: '/manifest.webmanifest',
   appleWebApp: {
@@ -77,10 +77,50 @@ const themeBoot = `try {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
 } catch (error) {}`;
 
+const chunkBoot = `(() => {
+  var KEY = 'aa-chunk-recovery';
+  function shouldRecover(msg, src) {
+    var m = String(msg || '');
+    var s = String(src || '');
+    return /ChunkLoadError|Loading chunk|Failed to fetch dynamically imported module|Importing a module script failed/i.test(m)
+      || (/_next\\//.test(s) && /script|link/i.test(String(arguments && arguments[2] || '')));
+  }
+  async function recover() {
+    try {
+      if (sessionStorage.getItem(KEY)) return;
+      sessionStorage.setItem(KEY, '1');
+    } catch (e) { return; }
+    try {
+      if ('caches' in window) {
+        var keys = await caches.keys();
+        await Promise.all(keys.filter(function(k){return k.indexOf('auntie-angel-')===0;}).map(function(k){return caches.delete(k);}));
+      }
+      if ('serviceWorker' in navigator) {
+        var regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map(function(r){return r.unregister();}));
+      }
+    } catch (e) {}
+    location.reload();
+  }
+  window.addEventListener('error', function(e) {
+    var t = e && e.target;
+    var src = t && (t.src || t.href) || '';
+    if (src.indexOf('/_next/') !== -1) { recover(); return; }
+    if (shouldRecover(e && e.message, src)) recover();
+  }, true);
+  window.addEventListener('unhandledrejection', function(e) {
+    var r = e && e.reason;
+    var msg = (r && (r.message || r.toString())) || '';
+    if (shouldRecover(msg, '')) recover();
+  });
+  window.addEventListener('load', function(){ setTimeout(function(){ try{ sessionStorage.removeItem(KEY); }catch(e){} }, 4000); });
+})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GH" suppressHydrationWarning className={`${display.variable} ${body.variable}`}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: chunkBoot }} />
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
       <body className="bg-paper font-sans text-ink antialiased">

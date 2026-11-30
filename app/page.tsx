@@ -312,7 +312,6 @@ export default function DashboardPage() {
               </h2>
               <div className="mt-3 grid grid-cols-2 gap-2">
                 {[
-                  { href: '/literature/', icon: 'quote' as const, label: 'Literature', detail: 'Set texts & poems' },
                   { href: '/papers/', icon: 'layers' as const, label: 'Past papers', detail: `${pastPapers.length} papers` },
                   { href: '/orals/', icon: 'headphones' as const, label: 'Oral English', detail: 'Listen & answer' },
                   { href: '/practice/', icon: 'target' as const, label: 'Timed mock', detail: 'Exam pace' },

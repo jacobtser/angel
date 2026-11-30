@@ -10,7 +10,6 @@ export interface NavItem {
 export const studyNav: NavItem[] = [
   { href: '/', label: 'Today', icon: 'home', short: 'Today' },
   { href: '/subjects/', label: 'Subjects', icon: 'book', short: 'Subjects' },
-  { href: '/literature/', label: 'Literature', icon: 'quote' },
   { href: '/papers/', label: 'Past papers', icon: 'layers' },
   { href: '/practice/', label: 'Practice & mocks', icon: 'target', short: 'Practice' },
   { href: '/games/', label: 'Games', icon: 'play', short: 'Games' },

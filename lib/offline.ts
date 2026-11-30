@@ -8,7 +8,7 @@
  * a whole subject's pages and source PDFs in a named cache so she can press
  * "Download for offline" and then study on a bus with no data.
  */
-import { allLiterature, subjectById, topicPath, topicsForSubject } from '@/content/subjects';
+import { subjectById, topicPath, topicsForSubject } from '@/content/subjects';
 import { oralVideos } from '@/content/oral-videos';
 import type { SubjectId } from './types';
 
@@ -44,9 +44,7 @@ export function subjectOfflineUrls(subjectId: SubjectId): string[] {
   if (subject.paperUrl) urls.add(subject.paperUrl);
 
   if (subjectId === 'english') {
-    urls.add('/literature/');
     urls.add('/orals/');
-    for (const text of allLiterature) urls.add(`/literature/${text.id}/`);
     for (const video of oralVideos) urls.add(video.src);
   }
 

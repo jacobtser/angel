@@ -1,4 +1,4 @@
-import type { LiteratureText, PastPaper, PastQuestion, SubjectId, SubjectMeta, Topic } from './types';
+import type { PastPaper, PastQuestion, SubjectId, SubjectMeta, Topic } from './types';
 import { subjectById } from '@/content/subjects';
 
 function trim(s: string | undefined, max = 400): string {
@@ -65,32 +65,6 @@ export function buildTopicKnowledge(topic: Topic): string {
   ]);
 }
 
-export function buildLiteratureKnowledge(text: LiteratureText, cycleNote?: string): string {
-  const structure = text.structure?.slice(0, 12).map((p) => `- ${p.label} ${p.title}: ${trim(p.summary, 220)}`).join('\n') || '';
-  const chars = text.characters?.slice(0, 12).map((c) => `- ${c.name} (${c.role}) traits: ${c.traits?.join(', ') || ''}. Arc: ${trim(c.arc, 200)}`).join('\n') || '';
-  const themes = text.themes?.slice(0, 10).map((t) => `- ${t.title}: ${trim(t.body, 220)} Evidence: ${trim(t.evidence, 180)}`).join('\n') || '';
-  const symbols = text.symbols?.slice(0, 10).map((s) => `- ${s.name}: ${trim(s.meaning, 180)}`).join('\n') || '';
-  const quotes = text.quotes?.slice(0, 12).map((q) => `- “${trim(q.text, 160)}” — ${q.who}. Context: ${trim(q.context, 140)}. Use: ${trim(q.use, 140)}`).join('\n') || '';
-  const prompts = text.essayPrompts?.slice(0, 8).map((p, i) => `${i + 1}. ${trim(p, 220)}`).join('\n') || '';
-  const focus = text.examFocus?.slice(0, 10).map((f) => `- ${trim(f, 180)}`).join('\n') || '';
-
-  return lines([
-    `LITERATURE TEXT: ${text.title} by ${text.author} (${text.genre}, ${text.origin}, ${text.year})`,
-    `Cycle: ${text.cycle}`,
-    `Setting: ${trim(text.setting, 220)}`,
-    `Overview: ${trim(text.blurb, 320)}`,
-    `Why it matters: ${trim(text.whyItMatters, 320)}`,
-    structure ? `${text.structureLabel || 'Structure'}:\n${structure}` : '',
-    chars ? `CHARACTERS:\n${chars}` : '',
-    themes ? `THEMES:\n${themes}` : '',
-    symbols ? `SYMBOLS/MOTIFS:\n${symbols}` : '',
-    quotes ? `KEY QUOTATIONS (use accurately):\n${quotes}` : '',
-    prompts ? `ESSAY PROMPTS:\n${prompts}` : '',
-    focus ? `EXAM FOCUS:\n${focus}` : '',
-    text.sourceNote ? `Source note: ${trim(text.sourceNote, 240)}` : '',
-    cycleNote ? `Cycle note: ${trim(cycleNote, 260)}` : '',
-  ]);
-}
 
 export function buildPaperQuestionKnowledge(paper: PastPaper, item: PastQuestion): string {
   const s = subjectById[paper.subject];
@@ -124,7 +98,7 @@ export function buildPaperOverviewKnowledge(paper: PastPaper): string {
 export function buildSiteKnowledgeSummary(): string {
   return lines([
     'SITE: Auntie Angel — offline-first WASSCE study companion (English Language, Core Mathematics, Management in Living).',
-    'Modules include: subject/topic lessons (big idea, analogy, worked examples, pitfalls, exam tips), practice quizzes/mocks/diagnostics/fix/review cards, past papers with worked/model answers, English literature set-text notes, oral English drills, games, journal/wellbeing, progress/readiness tracking.',
+    'Modules include: subject/topic lessons (big idea, analogy, worked examples, pitfalls, exam tips), practice quizzes/mocks/diagnostics/fix/review cards, past papers with worked/model answers, oral English drills, games, journal/wellbeing, progress/readiness tracking.',
     'Tutor role: Jacob is Socratic, concise by default, detailed when asked; uses on-screen/module knowledge to guide accurately without inventing facts.',
   ]);
 }

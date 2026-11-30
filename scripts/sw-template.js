@@ -30,7 +30,7 @@ self.addEventListener('activate', (event) => {
       const keys = await caches.keys();
       await Promise.all(
         keys
-          .filter((key) => key.startsWith('auntie-angel-precache-') && key !== PRECACHE)
+          .filter((key) => key.startsWith('auntie-angel-') && key !== PRECACHE && key !== DOWNLOADS)
           .map((key) => caches.delete(key)),
       );
       await self.clients.claim();
@@ -43,7 +43,6 @@ async function networkFirstNavigation(request) {
   try {
     const response = await fetch(request);
     if (response && response.ok) {
-      // Keep the latest HTML for this route, even if it was not in the build.
       cache.put(request, response.clone()).catch(() => {});
       return response;
     }
@@ -69,22 +68,37 @@ async function cacheFirst(request) {
   if (cached) return cached;
   try {
     const response = await fetch(request);
-    if (response.ok) {
+    if (response && response.ok) {
       const cache = await caches.open(PRECACHE);
       cache.put(request, response.clone()).catch(() => {});
     }
     return response;
   } catch {
-    // If the network fails, try again across all caches (including per-subject downloads).
     const fallback = await caches.match(request);
     if (fallback) return fallback;
-    throw new Error('offline');
+    return new Response('', { status: 504, statusText: 'Offline' });
   }
 }
 
+async function staleWhileRevalidate(request) {
+  const cache = await caches.open(PRECACHE);
+  const cached = await cache.match(request);
+  const network = fetch(request)
+    .then((response) => {
+      if (response && response.ok) cache.put(request, response.clone()).catch(() => {});
+      return response;
+    })
+    .catch(() => null);
+  if (cached) {
+    void network;
+    return cached;
+  }
+  const response = await network;
+  if (response) return response;
+  return new Response('', { status: 504, statusText: 'Offline' });
+}
+
 async function pdfOrDownload(request) {
-  // The explicit "Save offline" action puts a full response in DOWNLOADS.
-  // When online, still prefer the network so a newly saved file is fresh.
   try {
     const response = await fetch(request);
     if (response.ok) return response;
@@ -116,13 +130,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Never serve stale service worker or manifest from cache-first long-term logic;
+  // these should be fresh so installs/updates work.
+  if (url.pathname === '/sw.js' || url.pathname === '/manifest.webmanifest') {
+    event.respondWith(staleWhileRevalidate(request));
+    return;
+  }
+
   if (
     url.pathname.startsWith('/_next/static/') ||
     url.pathname.startsWith('/icons/') ||
     url.pathname.startsWith('/videos/') ||
-    url.pathname === '/manifest.webmanifest' ||
     url.pathname === '/og.png' ||
-    url.pathname === '/sw.js' ||
     /\.(?:mp4|webm|mov|m4a)$/i.test(url.pathname)
   ) {
     event.respondWith(cacheFirst(request));
@@ -132,5 +151,12 @@ self.addEventListener('fetch', (event) => {
 self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'SKIP_WAITING') {
     self.skipWaiting();
+  }
+  if (event.data && event.data.type === 'CLEAR_CACHES') {
+    event.waitUntil(
+      caches.keys().then((keys) =>
+        Promise.all(keys.filter((k) => k.startsWith('auntie-angel-')).map((k) => caches.delete(k))),
+      ),
+    );
   }
 });
