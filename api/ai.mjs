@@ -42,8 +42,11 @@ function rateLimited(ip) {
 
 function sameOrigin(req) {
   const fetchSite = req.headers['sec-fetch-site'];
-  if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') return false;
   const origin = req.headers.origin;
+  // Browsers always send Origin and/or Sec-Fetch-Site on a POST fetch. A
+  // request with neither comes from a script (curl etc.), not the site.
+  if (!fetchSite && !origin) return false;
+  if (fetchSite && fetchSite !== 'same-origin') return false;
   if (!origin) return true;
   const host = req.headers['x-forwarded-host'] || req.headers.host;
   try {
